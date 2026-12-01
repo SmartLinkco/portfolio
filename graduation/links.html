@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Invite link builder · SGB Graduation</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0E1B3D; color: #F6F1E6; font-family: Montserrat, system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 18px 60px; }
+  h1 { margin: 0 0 6px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 40px; }
+  p.lead { margin: 0 0 24px; color: #C9C4BA; line-height: 1.6; font-size: 14.5px; }
+  code { background: rgba(255,255,255,.08); padding: 1px 6px; border-radius: 4px; font-size: 13px; }
+  label { display: block; font-size: 12px; font-weight: 600; letter-spacing: .2em; color: #C9A24B; margin: 18px 0 8px; }
+  textarea, input[type=text] {
+    width: 100%; padding: 14px; border-radius: 10px; border: 1px solid rgba(201,162,75,.45);
+    background: #13244F; color: #fff; font: 15px/1.5 Montserrat, system-ui, sans-serif;
+  }
+  textarea { min-height: 170px; resize: vertical; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+  button, .btn {
+    min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #C9A24B;
+    background: #C9A24B; color: #0A1430; font: 600 13px Montserrat, sans-serif; cursor: pointer;
+    display: inline-flex; align-items: center; text-decoration: none;
+  }
+  button.ghost, .btn.ghost { background: transparent; color: #E2C47A; }
+  ul { list-style: none; padding: 0; margin: 26px 0 0; display: flex; flex-direction: column; gap: 12px; }
+  li { background: #13244F; border: 1px solid rgba(201,162,75,.3); border-radius: 12px; padding: 16px; }
+  li strong { font-size: 16px; }
+  li .tag { margin-left: 8px; font-size: 11px; font-weight: 600; letter-spacing: .14em; color: #0A1430; background: #E2C47A; padding: 3px 8px; border-radius: 999px; }
+  li .url { display: block; margin: 8px 0 12px; font-size: 13px; color: #B9C2DA; word-break: break-all; }
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #F6F1E6; color: #0E1B3D; padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 600; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.on { opacity: 1; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Invite link builder</h1>
+  <p class="lead">One guest per line. Add <code>+</code> at the end of a name to also invite that guest to the after-party at Rubies Cuisine. For example:<br><code>Ruby Kumi Mensah +</code><br><code>Kwame Asante</code></p>
+
+  <label for="base">INVITATION PAGE ADDRESS</label>
+  <input type="text" id="base" value="">
+
+  <label for="names">GUESTS</label>
+  <textarea id="names" placeholder="Ruby Kumi Mensah +&#10;Kwame Asante"></textarea>
+
+  <div class="row">
+    <button type="button" id="build">Create links</button>
+    <button type="button" class="ghost" id="copy-all">Copy all links</button>
+  </div>
+
+  <ul id="out"></ul>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function () {
+  const base = document.getElementById('base');
+  // Folder of this page, whether it was opened as /graduation/links.html or /graduation/links
+  base.value = location.origin + location.pathname.replace(/[^/]*$/, '');
+  const names = document.getElementById('names');
+  const out = document.getElementById('out');
+  const toast = document.getElementById('toast');
+  try { names.value = localStorage.getItem('sgb-guests') || ''; } catch (e) {}
+
+  function say(t) { toast.textContent = t; toast.classList.add('on'); setTimeout(() => toast.classList.remove('on'), 1600); }
+  async function copy(t) {
+    try { await navigator.clipboard.writeText(t); say('Copied'); }
+    catch (e) { prompt('Copy this:', t); }
+  }
+  function parse() {
+    return names.value.split('\n').map(l => l.trim()).filter(Boolean).map(l => {
+      const party = /\+\s*$/.test(l);
+      return { name: l.replace(/\+\s*$/, '').trim(), party };
+    }).filter(g => g.name);
+  }
+  function linkFor(g) {
+    const b = base.value.trim() || location.origin + '/';
+    return b + '?=' + encodeURIComponent(g.name).replace(/%20/g, '+') + (g.party ? '&party=1' : '');
+  }
+  function messageFor(g, url) {
+    const firstName = g.name.split(' ')[0];
+    return `Hello ${firstName},\n\nI'm delighted to share that I will be graduating with First Class Honours in BSc Computer Science from GCTU on Saturday, 12 December 2026` +
+      (g.party ? `, and I'd love for you to join me at the ceremony and the after-party afterwards.` : `, and I would be honoured to have you celebrate this milestone with me.`) +
+      `\n\nHere is your personal invitation:\n${url}\n\nWarm regards,\nStephen`;
+  }
+  function build() {
+    try { localStorage.setItem('sgb-guests', names.value); } catch (e) {}
+    out.innerHTML = '';
+    parse().forEach(g => {
+      const url = linkFor(g);
+      const li = document.createElement('li');
+      const s = document.createElement('strong'); s.textContent = g.name; li.appendChild(s);
+      if (g.party) { const t = document.createElement('span'); t.className = 'tag'; t.textContent = 'AFTER-PARTY'; li.appendChild(t); }
+      const u = document.createElement('a'); u.className = 'url'; u.href = url; u.target = '_blank'; u.rel = 'noopener'; u.textContent = url; li.appendChild(u);
+      const row = document.createElement('div'); row.className = 'row'; row.style.marginTop = '0';
+      const c = document.createElement('button'); c.type = 'button'; c.className = 'ghost'; c.textContent = 'Copy link';
+      c.onclick = () => copy(url);
+      const m = document.createElement('button'); m.type = 'button'; m.className = 'ghost'; m.textContent = 'Copy message';
+      m.onclick = () => copy(messageFor(g, url));
+      const w = document.createElement('a'); w.className = 'btn'; w.target = '_blank'; w.rel = 'noopener';
+      w.href = 'https://wa.me/?text=' + encodeURIComponent(messageFor(g, url)); w.textContent = 'Send on WhatsApp';
+      row.append(c, m, w); li.appendChild(row);
+      out.appendChild(li);
+    });
+  }
+  document.getElementById('build').onclick = build;
+  document.getElementById('copy-all').onclick = () => {
+    const list = parse(); if (!list.length) return say('Add some names first');
+    copy(list.map(g => g.name + (g.party ? ' (+ after-party)' : '') + ': ' + linkFor(g)).join('\n'));
+  };
+  if (names.value) build();
+})();
+</script>
+</body>
+</html>

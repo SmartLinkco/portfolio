@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You're invited · Stephen Gyan Bimpong's Graduation</title>
+<meta name="description" content="Stephen Gyan Bimpong graduates with First Class Honours in BSc Computer Science from GCTU on Saturday, 12 December 2026. Open your personal invitation.">
+<meta name="theme-color" content="#0E1B3D">
+<!-- Personal invitations: keep them out of search results -->
+<meta name="robots" content="noindex, nofollow">
+
+<!-- Link preview (WhatsApp, iMessage, Telegram, social) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.stephengyanbimpong.com/graduation/">
+<meta property="og:title" content="You're invited · Stephen Gyan Bimpong's Graduation">
+<meta property="og:description" content="BSc Computer Science, First Class Honours · GCTU · Saturday, 12 December 2026. Tap to open your personal invitation.">
+<meta property="og:image" content="https://www.stephengyanbimpong.com/graduation/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Root-relative paths so assets load whether the address ends in /graduation or /graduation/ -->
+<link rel="icon" href="/graduation/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/graduation/portrait.jpg" as="image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy: #0E1B3D;
+    --navy-2: #13244F;
+    --ink: #0A1430;
+    --gold: #C9A24B;
+    --gold-hi: #E2C47A;
+    --ivory: #F6F1E6;
+    --paper: #FBF8F1;
+    --muted: #B9B4A8;
+    --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --sans: Montserrat, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    background: var(--navy);
+    color: var(--ivory);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  body.locked { overflow: hidden; }
+  a { color: inherit; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* ---------- Envelope intro ---------- */
+  #intro {
+    position: fixed; inset: 0; z-index: 10;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px;
+    padding: 24px;
+    background:
+      radial-gradient(ellipse at 50% 40%, rgba(201,162,75,0.10), transparent 60%),
+      var(--navy);
+    transition: opacity .8s ease, visibility .8s ease;
+  }
+  #intro.gone { opacity: 0; visibility: hidden; }
+  .intro-kicker { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .34em; color: var(--gold); text-align: center; }
+
+  .envelope {
+    position: relative;
+    width: min(86vw, 420px);
+    aspect-ratio: 1.5 / 1;
+    border: 0; padding: 0; cursor: pointer;
+    background: transparent;
+    perspective: 1200px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .envelope:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 10px; border-radius: 6px; }
+  .env-back {
+    position: absolute; inset: 0; border-radius: 6px;
+    background: #E9E1CF;
+    box-shadow: 0 30px 60px rgba(0,0,0,.45);
+  }
+  .env-letter {
+    position: absolute; left: 7%; right: 7%; top: 8%; height: 84%;
+    background: var(--paper); border-radius: 3px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+    color: var(--navy); text-align: center;
+    transition: transform 1s cubic-bezier(.2,.8,.2,1) .55s, opacity .3s ease .35s;
+    z-index: 1;
+    opacity: 0;
+  }
+  .envelope.open .env-letter { opacity: 1; }
+  .env-letter span { font-family: var(--serif); font-size: clamp(18px, 5vw, 24px); font-weight: 600; }
+  .env-letter small { font-size: 11px; letter-spacing: .3em; color: #6B5726; font-weight: 600; }
+  .env-front {
+    position: absolute; inset: 0; z-index: 2; border-radius: 6px; overflow: hidden;
+    pointer-events: none;
+  }
+  .env-front::before, .env-front::after {
+    content: ""; position: absolute; bottom: 0; width: 0; height: 0;
+  }
+  /* left & right side folds */
+  .env-front::before {
+    left: 0;
+    border-bottom: calc(min(86vw, 420px) / 1.5) solid #F1EADB;
+    border-right: calc(min(86vw, 420px) / 2) solid transparent;
+  }
+  .env-front::after {
+    right: 0;
+    border-bottom: calc(min(86vw, 420px) / 1.5) solid #ECE4D2;
+    border-left: calc(min(86vw, 420px) / 2) solid transparent;
+  }
+  .env-bottom {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 58%; z-index: 3;
+    background: #F4EEE1;
+    clip-path: polygon(0 100%, 50% 8%, 100% 100%);
+    border-radius: 0 0 6px 6px;
+    display: flex; align-items: flex-end; justify-content: center; padding-bottom: 7%;
+  }
+  .env-to {
+    font-family: var(--serif); color: var(--navy); text-align: center; line-height: 1.15;
+    width: 78%;
+  }
+  .env-to small { display: block; font-family: var(--sans); font-size: 11px; letter-spacing: .28em; color: #6B5726; font-weight: 600; margin-bottom: 4px; }
+  .env-to b { font-weight: 600; font-size: clamp(17px, 5vw, 23px); }
+  .env-flap {
+    position: absolute; left: 0; right: 0; top: 0; height: 62%; z-index: 4;
+    transform-origin: top center;
+    transition: transform .7s cubic-bezier(.4,0,.2,1), z-index 0s .35s;
+  }
+  .env-flap::before {
+    content: ""; position: absolute; inset: 0;
+    background: #E3D9C2;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,.15));
+  }
+  .seal {
+    position: absolute; left: 50%; top: 100%; z-index: 5;
+    width: 64px; height: 64px; margin: -40px 0 0 -32px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #D9B562, #A8822F 70%);
+    box-shadow: 0 4px 10px rgba(0,0,0,.35), inset 0 0 0 3px rgba(255,255,255,.12);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--serif); font-weight: 700; font-size: 21px; color: #3B2C0B; letter-spacing: .04em;
+    transition: opacity .3s ease;
+  }
+  .envelope.open .seal { opacity: 0; }
+  .envelope.open .env-flap { transform: rotateX(180deg); z-index: 0; }
+  .envelope.open .env-letter { transform: translateY(-46%); }
+  .tap-hint {
+    margin: 0; font-size: 13px; letter-spacing: .18em; color: var(--muted);
+    animation: pulse 2.2s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%,100% { opacity: .45 } 50% { opacity: 1 } }
+
+  /* ---------- Invitation ---------- */
+  main {
+    max-width: 680px; margin: 0 auto;
+    padding: max(28px, env(safe-area-inset-top)) 20px 56px;
+    opacity: 0; transform: translateY(16px);
+    transition: opacity .9s ease .1s, transform .9s ease .1s;
+  }
+  main.shown { opacity: 1; transform: none; }
+
+  .card {
+    position: relative;
+    border: 1.5px solid var(--gold);
+    padding: 8px;
+  }
+  .card-inner {
+    border: 1px solid rgba(201,162,75,.4);
+    padding: 44px 26px 40px;
+    text-align: center;
+    display: flex; flex-direction: column; align-items: center; gap: 22px;
+  }
+  /* portrait in an arched gold frame, with the cap as a badge */
+  .portrait { position: relative; width: clamp(140px, 40vw, 176px); margin-bottom: 18px; }
+  .portrait img {
+    /* height:auto lets aspect-ratio win over the height attribute in the HTML */
+    display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%;
+    border-radius: 999px 999px 10px 10px;
+    border: 1.5px solid var(--gold); padding: 5px; background: var(--navy);
+  }
+  .cap-badge {
+    position: absolute; left: 50%; bottom: -20px; transform: translateX(-50%);
+    width: 46px; height: 46px; border-radius: 50%;
+    background: var(--navy); border: 1.5px solid var(--gold);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .cap { width: 26px; height: 21px; }
+  .greet { margin: 0; font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--gold-hi); }
+  .kicker { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .3em; line-height: 1.9; color: var(--ivory); }
+  .kicker em { font-style: normal; color: var(--gold); }
+  h1 {
+    margin: 0; font-family: var(--serif); font-weight: 600;
+    font-size: clamp(48px, 13vw, 84px); line-height: .98; color: #fff;
+  }
+  .rule { display: flex; align-items: center; gap: 14px; }
+  .rule i { width: 64px; height: 1px; background: var(--gold); }
+  .rule b { width: 8px; height: 8px; background: var(--gold); transform: rotate(45deg); }
+  .degree { margin: 0; font-family: var(--serif); font-style: italic; font-size: clamp(22px, 6vw, 30px); color: var(--gold-hi); line-height: 1.2; }
+  .honours {
+    margin: -8px 0 0; display: flex; align-items: center; gap: 12px;
+    font-size: 13px; font-weight: 700; letter-spacing: .3em; color: var(--gold);
+  }
+  .honours::before, .honours::after { content: ""; width: 6px; height: 6px; background: var(--gold); transform: rotate(45deg); }
+  .uni { margin: 0; font-size: 12.5px; font-weight: 600; letter-spacing: .2em; line-height: 1.7; }
+  .message { margin: 0; max-width: 520px; font-family: var(--serif); font-size: 21px; line-height: 1.5; color: #E8E2D4; }
+
+  /* countdown */
+  .countdown { width: 100%; }
+  .countdown-label { margin: 0 0 12px; font-size: 11px; font-weight: 600; letter-spacing: .3em; color: var(--gold); }
+  .count-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  .count-cell { border: 1px solid rgba(201,162,75,.35); padding: 14px 4px 10px; background: rgba(255,255,255,.02); }
+  .count-cell strong { display: block; font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 9vw, 44px); line-height: 1; color: #fff; font-variant-numeric: tabular-nums; }
+  .count-cell span { display: block; margin-top: 6px; font-size: 11px; letter-spacing: .22em; color: var(--muted); }
+  .count-done { margin: 0; font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--gold-hi); }
+
+  /* events */
+  .section-title { margin: 44px 0 16px; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: .32em; color: var(--gold); }
+  .event {
+    background: var(--navy-2);
+    border: 1px solid rgba(201,162,75,.3);
+    padding: 26px 22px 22px;
+    margin-bottom: 16px;
+  }
+  .event.party { background: #0C0C0E; border-color: rgba(212,175,90,.45); position: relative; overflow: hidden; }
+  .event.party::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--gold); }
+  .event-tag { margin: 0 0 6px; font-size: 11px; font-weight: 600; letter-spacing: .28em; color: var(--gold); }
+  .event h2 { margin: 0 0 18px; font-family: var(--serif); font-weight: 600; font-size: 32px; line-height: 1.1; color: #fff; }
+  .event h2 em { color: var(--gold-hi); }
+  .facts { margin: 0 0 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; }
+  .facts div { min-width: 0; }
+  .facts dt { font-size: 11px; font-weight: 600; letter-spacing: .24em; color: var(--muted); margin-bottom: 4px; }
+  .facts dd { margin: 0; font-size: 16px; font-weight: 500; color: #fff; line-height: 1.35; }
+  .exclusive { margin: -4px 0 18px; font-size: 13.5px; line-height: 1.5; color: #D9D3C6; }
+  .exclusive b { color: var(--gold-hi); font-weight: 600; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 46px; padding: 0 18px;
+    border: 1px solid var(--gold); border-radius: 999px;
+    background: transparent; color: var(--gold-hi);
+    font: 600 13px/1 var(--sans); letter-spacing: .04em; text-decoration: none; cursor: pointer;
+    transition: background .2s, color .2s;
+  }
+  .btn:hover { background: rgba(201,162,75,.12); }
+  .btn:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; }
+  .btn svg { width: 16px; height: 16px; flex: none; }
+  .btn.solid { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  .btn.solid:hover { background: var(--gold-hi); }
+
+  /* calendar popover */
+  .cal-wrap { position: relative; }
+  .cal-menu {
+    position: absolute; left: 0; bottom: calc(100% + 8px); z-index: 2;
+    min-width: 220px; padding: 6px;
+    background: var(--paper); border-radius: 12px; box-shadow: 0 14px 40px rgba(0,0,0,.4);
+    display: none;
+  }
+  .cal-menu.open { display: block; }
+  .cal-menu a, .cal-menu button {
+    display: block; width: 100%; text-align: left;
+    padding: 12px 14px; border: 0; border-radius: 8px; background: transparent;
+    font: 500 14px/1.2 var(--sans); color: var(--navy); text-decoration: none; cursor: pointer;
+  }
+  .cal-menu a:hover, .cal-menu button:hover { background: #EFE7D6; }
+
+  /* rsvp */
+  .rsvp {
+    margin-top: 40px; padding: 34px 22px;
+    text-align: center;
+    background: var(--paper); color: var(--navy);
+  }
+  .rsvp h2 { margin: 0 0 8px; font-family: var(--serif); font-weight: 600; font-size: 34px; }
+  .rsvp p { margin: 0 0 22px; font-size: 14.5px; line-height: 1.6; color: #3A4460; }
+  .rsvp .actions { justify-content: center; }
+  .rsvp .btn { border-color: var(--navy); color: var(--navy); }
+  .rsvp .btn:hover { background: rgba(14,27,61,.07); }
+  .rsvp .btn.solid { background: var(--navy); color: var(--ivory); }
+  .rsvp .btn.solid:hover { background: var(--navy-2); }
+
+  footer { margin-top: 40px; text-align: center; display: flex; flex-direction: column; gap: 10px; }
+  footer .code { margin: 0; font-family: var(--mono); font-size: 13px; color: #8E96AC; }
+  footer .code b { color: var(--gold); font-weight: 500; }
+  footer .sign { margin: 0; font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--gold-hi); }
+
+  @media (max-width: 380px) {
+    .facts { grid-template-columns: minmax(0, 1fr); }
+    .card-inner { padding: 36px 16px 32px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; }
+  }
+</style>
+<!-- Without JavaScript the envelope can't open, so show the invitation directly -->
+<noscript><style>
+  #intro { display: none; }
+  body.locked { overflow: auto; }
+  main { opacity: 1; transform: none; }
+</style></noscript>
+</head>
+<body class="locked">
+
+<!-- ============ Envelope intro ============ -->
+<section id="intro" aria-label="Your invitation">
+  <p class="intro-kicker">A PERSONAL INVITATION</p>
+  <button class="envelope" id="envelope" type="button" aria-label="Open your invitation">
+    <div class="env-back"></div>
+    <div class="env-letter" aria-hidden="true">
+      <small>CLASS OF 2026</small>
+      <span>Stephen Gyan Bimpong</span>
+    </div>
+    <div class="env-front"></div>
+    <div class="env-bottom">
+      <div class="env-to"><small>FOR</small><b class="js-name">Our Honoured Guest</b></div>
+    </div>
+    <div class="env-flap"><div class="seal" aria-hidden="true">SGB</div></div>
+  </button>
+  <p class="tap-hint">TAP TO OPEN</p>
+</section>
+
+<!-- ============ Invitation ============ -->
+<main id="invite">
+  <article class="card">
+    <div class="card-inner">
+      <div class="portrait">
+        <img src="/graduation/portrait.jpg" alt="Stephen Gyan Bimpong" width="480" height="600">
+        <span class="cap-badge" aria-hidden="true">
+          <svg class="cap" viewBox="0 0 72 56" fill="none"><path d="M36 4 L68 18 L36 32 L4 18 Z" stroke="#C9A24B" stroke-width="3.5" stroke-linejoin="round"/><path d="M16 24 V38 C16 44 26 48 36 48 C46 48 56 44 56 38 V24" stroke="#C9A24B" stroke-width="3.5" stroke-linejoin="round"/><path d="M64 20 V36" stroke="#C9A24B" stroke-width="3.5" stroke-linecap="round"/><circle cx="64" cy="39" r="3.5" fill="#C9A24B"/></svg>
+        </span>
+      </div>
+
+      <p class="greet">Dear <span class="js-name">Honoured Guest</span>,</p>
+      <p class="kicker">YOU ARE CORDIALLY INVITED<br>TO <em>THE GRADUATION OF</em></p>
+
+      <h1>Stephen Gyan<br>Bimpong</h1>
+
+      <div class="rule" aria-hidden="true"><i></i><b></b><i></i></div>
+
+      <p class="degree">Bachelor of Science in Computer Science</p>
+      <p class="honours">FIRST CLASS HONOURS</p>
+      <p class="uni">GHANA COMMUNICATION<br>TECHNOLOGY UNIVERSITY</p>
+
+      <p class="message">It has been a journey of learning, growth and perseverance, and it wouldn't feel complete without the people who walked it with me. I would be honoured to have you celebrate this milestone with me.</p>
+
+      <div class="countdown" id="countdown" aria-live="off">
+        <p class="countdown-label">COUNTING DOWN TO THE DAY</p>
+        <div class="count-grid">
+          <div class="count-cell"><strong id="cd-d">--</strong><span>DAYS</span></div>
+          <div class="count-cell"><strong id="cd-h">--</strong><span>HOURS</span></div>
+          <div class="count-cell"><strong id="cd-m">--</strong><span>MINS</span></div>
+          <div class="count-cell"><strong id="cd-s">--</strong><span>SECS</span></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <h2 class="section-title" id="details-title">THE DETAILS</h2>
+
+  <!-- Ceremony -->
+  <section class="event" aria-labelledby="ev1">
+    <p class="event-tag">01 · THE CEREMONY</p>
+    <h2 id="ev1">Graduation <em>Ceremony</em></h2>
+    <dl class="facts">
+      <div><dt>DATE</dt><dd>Saturday,<br>12 December 2026</dd></div>
+      <div><dt>TIME</dt><dd>9:00 AM</dd></div>
+      <div><dt>VENUE</dt><dd>The Forecourt, GCTU</dd></div>
+      <div><dt>ARRIVAL</dt><dd>Please be seated by 8:45 AM</dd></div>
+    </dl>
+    <div class="actions">
+      <a class="btn" id="map-ceremony" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Directions
+      </a>
+      <div class="cal-wrap">
+        <button class="btn js-cal" type="button" data-event="ceremony" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          Add to calendar
+        </button>
+        <div class="cal-menu" role="menu"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- After-party (only rendered for guests whose link has &party=1) -->
+  <section class="event party" id="party" aria-labelledby="ev2" hidden>
+    <p class="event-tag">02 · THE AFTER-PARTY</p>
+    <h2 id="ev2">The degree is done. <em>Let's celebrate.</em></h2>
+    <p class="exclusive">This part of the day is <b>strictly by invitation</b>, and you're on the list, <b class="js-first">friend</b>.</p>
+    <dl class="facts">
+      <div><dt>DATE</dt><dd>Saturday,<br>12 December 2026</dd></div>
+      <div><dt>TIME</dt><dd>2:00 PM</dd></div>
+      <div><dt>VENUE</dt><dd>Rubies Cuisine, Achiaman</dd></div>
+      <div id="dress-row"><dt>DRESS CODE</dt><dd id="dress-code"></dd></div>
+    </dl>
+    <div class="actions">
+      <a class="btn" id="map-party" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Directions
+      </a>
+      <div class="cal-wrap">
+        <button class="btn js-cal" type="button" data-event="party" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          Add to calendar
+        </button>
+        <div class="cal-menu" role="menu"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="rsvp" aria-labelledby="rsvp-title">
+    <h2 id="rsvp-title">Will you join me?</h2>
+    <p id="rsvp-line">Kindly let me know at your earliest convenience.</p>
+    <div class="actions">
+      <a class="btn solid" id="rsvp-yes" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        Joyfully accept
+      </a>
+      <a class="btn" id="rsvp-no" target="_blank" rel="noopener">Regretfully decline</a>
+    </div>
+  </section>
+
+  <footer>
+    <p class="code">// degree.compile() → <b>success</b></p>
+    <p class="sign">With gratitude, Stephen</p>
+  </footer>
+</main>
+
+<script>
+/* =====================================================================
+   SETTINGS: edit these four lines, then commit.
+   ===================================================================== */
+const CONFIG = {
+  // Your WhatsApp number in international format, digits only (no +, no leading 0).
+  // e.g. 0244 123 456  ->  "233244123456"
+  whatsapp: "233592548849",
+  // RSVP deadline as you'd like it written, e.g. "Tuesday, 8 December". Leave "" to hide.
+  rsvpBy: "Tuesday, 8 December",
+  // After-party dress code, e.g. "Smart casual · white & gold". Leave "" to hide.
+  // If you change it, also update the DESCRIPTION line in after-party.ics.
+  dressCode: "Smart casual · white & gold",
+  // End times used for calendar entries (Accra time, which is GMT/UTC+0).
+  ceremonyEnds: "12:00",
+  partyEnds: "18:00"
+};
+/* ===================================================================== */
+
+(function () {
+  // ---------- Who is this invite for? ----------
+  // Supports:  ?=Ruby Kumi Mensah   ?name=Ruby+Kumi+Mensah   ?to=Ruby   (+ &party=1)
+  const params = new URLSearchParams(location.search);
+  let raw = params.get('name') || params.get('to') || params.get('') || '';
+  if (!raw) {
+    // bare form: ?Ruby%20Kumi%20Mensah
+    const bare = location.search.replace(/^\?/, '').split('&')[0];
+    if (bare && !bare.includes('=')) { try { raw = decodeURIComponent(bare.replace(/\+/g, ' ')); } catch (e) {} }
+  }
+  const clean = raw.replace(/[\u0000-\u001F<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 60);
+  const name = clean
+    ? clean.split(' ').map(w => w ? w[0].toLocaleUpperCase() + w.slice(1) : w).join(' ')
+    : '';
+  const first = name ? name.split(' ')[0] : '';
+  const partyFlag = (params.get('party') || params.get('p') || '').toLowerCase();
+  const invitedToParty = ['1', 'yes', 'true', 'y'].includes(partyFlag);
+
+  document.querySelectorAll('.js-name').forEach(el => { el.textContent = name || (el.closest('.env-to') ? 'Our Honoured Guest' : 'Honoured Guest'); });
+  document.querySelectorAll('.js-first').forEach(el => { el.textContent = first || 'friend'; });
+  if (name) document.title = `${first}, you're invited · Stephen Gyan Bimpong's Graduation`;
+
+  // ---------- After-party visibility ----------
+  const party = document.getElementById('party');
+  if (invitedToParty) party.hidden = false;
+  if (CONFIG.dressCode) document.getElementById('dress-code').textContent = CONFIG.dressCode;
+  else document.getElementById('dress-row').remove();
+  document.getElementById('details-title').textContent = invitedToParty ? 'YOUR DAY WITH ME' : 'THE DETAILS';
+
+  // ---------- Envelope ----------
+  const intro = document.getElementById('intro');
+  const env = document.getElementById('envelope');
+  const main = document.getElementById('invite');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Hidden from screen readers until the envelope is opened (set here, so it stays readable without JS)
+  main.setAttribute('aria-hidden', 'true');
+  function reveal() {
+    if (env.classList.contains('open')) return;
+    env.classList.add('open');
+    setTimeout(() => {
+      intro.classList.add('gone');
+      document.body.classList.remove('locked');
+      main.removeAttribute('aria-hidden');
+      main.classList.add('shown');
+      window.scrollTo(0, 0);
+      // Move keyboard and screen-reader focus to the invitation, since the envelope button is now hidden
+      const heading = main.querySelector('h1');
+      heading.setAttribute('tabindex', '-1');
+      heading.focus({ preventScroll: true });
+    }, reduce ? 50 : 1700);
+  }
+  env.addEventListener('click', reveal);
+
+  // ---------- Countdown ----------
+  const target = new Date('2026-12-12T09:00:00Z').getTime();
+  const cd = { d: document.getElementById('cd-d'), h: document.getElementById('cd-h'), m: document.getElementById('cd-m'), s: document.getElementById('cd-s') };
+  const pad = n => String(n).padStart(2, '0');
+  function tick() {
+    const diff = target - Date.now();
+    if (diff <= 0) {
+      const box = document.getElementById('countdown');
+      const today = new Date().toISOString().slice(0, 10) === '2026-12-12';
+      box.innerHTML = '';
+      const p = document.createElement('p');
+      p.className = 'count-done';
+      p.textContent = today ? 'Today is the day!' : 'Thank you for celebrating with me.';
+      box.appendChild(p);
+      return clearInterval(timer);
+    }
+    const s = Math.floor(diff / 1000);
+    cd.d.textContent = Math.floor(s / 86400);
+    cd.h.textContent = pad(Math.floor(s % 86400 / 3600));
+    cd.m.textContent = pad(Math.floor(s % 3600 / 60));
+    cd.s.textContent = pad(s % 60);
+  }
+  const timer = setInterval(tick, 1000); tick();
+
+  // ---------- Maps ----------
+  const maps = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+  document.getElementById('map-ceremony').href = maps('Ghana Communication Technology University, Tesano, Accra');
+  document.getElementById('map-party').href = maps('Rubies Cuisine, Achiaman');
+
+  // ---------- Calendar ----------
+  const EVENTS = {
+    ceremony: {
+      title: "Stephen Gyan Bimpong's Graduation Ceremony",
+      start: '20261212T090000Z', end: '20261212T' + CONFIG.ceremonyEnds.replace(':', '') + '00Z',
+      location: 'The Forecourt, Ghana Communication Technology University (GCTU), Accra',
+      details: 'BSc Computer Science (First Class Honours) graduation of Stephen Gyan Bimpong. Please be seated by 8:45 AM.'
+    },
+    party: {
+      title: "Stephen's Graduation After-Party",
+      start: '20261212T140000Z', end: '20261212T' + CONFIG.partyEnds.replace(':', '') + '00Z',
+      location: 'Rubies Cuisine, Achiaman',
+      details: 'Graduation after-party (by invitation).' + (CONFIG.dressCode ? ' Dress code: ' + CONFIG.dressCode + '.' : '')
+    }
+  };
+  function googleUrl(e) {
+    const u = new URL('https://calendar.google.com/calendar/render');
+    u.searchParams.set('action', 'TEMPLATE');
+    u.searchParams.set('text', e.title);
+    u.searchParams.set('dates', e.start + '/' + e.end);
+    u.searchParams.set('location', e.location);
+    u.searchParams.set('details', e.details + '\n\n' + location.href);
+    return u.toString();
+  }
+  // Hosted .ics files: iPhones open these straight into Calendar (a generated download often lands in Files instead)
+  const ICS_FILES = { ceremony: '/graduation/ceremony.ics', party: '/graduation/after-party.ics' };
+  document.querySelectorAll('.js-cal').forEach(btn => {
+    const key = btn.dataset.event;
+    const menu = btn.nextElementSibling;
+    const g = document.createElement('a');
+    g.href = googleUrl(EVENTS[key]); g.target = '_blank'; g.rel = 'noopener'; g.setAttribute('role', 'menuitem');
+    g.textContent = 'Google Calendar';
+    const i = document.createElement('a');
+    i.href = ICS_FILES[key]; i.setAttribute('role', 'menuitem');
+    i.textContent = 'Apple / Outlook (.ics)';
+    i.addEventListener('click', () => close());
+    menu.append(g, i);
+    function close() { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    btn.addEventListener('click', ev => {
+      ev.stopPropagation();
+      const open = !menu.classList.contains('open');
+      document.querySelectorAll('.cal-menu.open').forEach(m => m.classList.remove('open'));
+      menu.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    g.addEventListener('click', close);
+  });
+  document.addEventListener('click', () => document.querySelectorAll('.cal-menu.open').forEach(m => m.classList.remove('open')));
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.querySelectorAll('.cal-menu.open').forEach(m => m.classList.remove('open')); });
+
+  // ---------- RSVP via WhatsApp ----------
+  if (CONFIG.rsvpBy) document.getElementById('rsvp-line').textContent = 'Kindly respond by ' + CONFIG.rsvpBy + '.';
+  const who = name || '[your name]';
+  const eventsText = invitedToParty ? 'the graduation ceremony and the after-party' : 'the graduation ceremony';
+  const yes = `Hi Stephen! This is ${who}. Congratulations! 🎓 I'm delighted to confirm I'll be at ${eventsText} on Saturday, 12 December.`;
+  const no = `Hi Stephen! This is ${who}. Congratulations on your graduation! 🎓 Unfortunately I won't be able to make it on 12 December, but I'm celebrating with you in spirit.`;
+  const wa = text => 'https://wa.me/' + (CONFIG.whatsapp || '') + '?text=' + encodeURIComponent(text);
+  document.getElementById('rsvp-yes').href = wa(yes);
+  document.getElementById('rsvp-no').href = wa(no);
+})();
+</script>
+</body>
+</html>

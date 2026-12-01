@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGB Graduation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ceremony-20261212@stephengyanbimpong.com
+DTSTAMP:20261201T000000Z
+DTSTART:20261212T090000Z
+DTEND:20261212T120000Z
+SUMMARY:Stephen Gyan Bimpong's Graduation Ceremony
+LOCATION:The Forecourt\, Ghana Communication Technology University (GCTU)\, Accra
+DESCRIPTION:BSc Computer Science (First Class Honours) graduation of Stephen Gyan Bimpong. Please be seated by 8:45 AM.\n\nhttps://www.stephengyanbimpong.com/graduation/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR

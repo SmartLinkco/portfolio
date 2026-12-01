@@ -979,6 +979,8 @@ nav a.active {
 
 .profile-portrait {
     width: 80%;
+    /* height:auto lets aspect-ratio win over the height attribute in the HTML */
+    height: auto;
     aspect-ratio: 3/4;
     object-fit: cover;
     border-radius: 24px;
