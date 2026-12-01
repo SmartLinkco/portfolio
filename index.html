@@ -4,35 +4,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stephen Gyan Bimpong | Tech Innovator & Systems Architect</title>
+    <title>Stephen Gyan Bimpong | Systems Architect & Founder of VeriTrack</title>
 
     <!-- SEO & Metadata -->
     <meta name="description"
-        content="Stephen Gyan Bimpong is a Systems Architect, Tech Coach, and Strategist building scalable digital platforms and high-performance tech teams. Expert in Enterprise Systems, AI Integration, and Workforce Development.">
-    <meta name="keywords"
-        content="Stephen Gyan Bimpong, Systems Architect Ghana, Tech Coach, Software Engineering Strategy, VeriTrack Systems, Enterprise Solutions, AI Integration, Tech Leadership">
+        content="Stephen Gyan Bimpong is a systems architect and the founder of VeriTrack. He designs and builds production platforms, AI integrations and automation for organisations in Ghana and beyond.">
     <meta name="author" content="Stephen Gyan Bimpong">
+    <link rel="canonical" href="https://stephengyanbimpong.vercel.app/">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="https://stephengyanbimpong.vercel.app/assets/images/logo.png">
     <link rel="apple-touch-icon" href="https://stephengyanbimpong.vercel.app/assets/images/logo.png">
-    <link rel="shortcut icon" href="https://stephengyanbimpong.vercel.app/assets/images/logo.png">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://stephengyanbimpong.vercel.app/">
-    <meta property="og:title" content="Stephen Gyan Bimpong | Tech Innovator & Systems Architect">
+    <meta property="og:title" content="Stephen Gyan Bimpong | Systems Architect & Founder of VeriTrack">
     <meta property="og:description"
-        content="Building scalable systems and elite tech talent. Explore executive coaching, strategic advisory, and architectural solutions by Stephen Gyan Bimpong.">
-    <meta property="og:image" content="https://stephengyanbimpong.vercel.app/assets/images/logo.png">
+        content="I build the systems organisations run on: production platforms, AI integrations and automation. Founder of VeriTrack: 219,200+ verified check-ins across 500+ branches.">
+    <meta property="og:image" content="https://stephengyanbimpong.vercel.app/assets/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://stephengyanbimpong.vercel.app/">
-    <meta property="twitter:title" content="Stephen Gyan Bimpong | Tech Innovator & Systems Architect">
+    <meta property="twitter:title" content="Stephen Gyan Bimpong | Systems Architect & Founder of VeriTrack">
     <meta property="twitter:description"
-        content="Building scalable systems and elite tech talent. Explore executive coaching, strategic advisory, and architectural solutions.">
-    <meta property="twitter:image" content="https://stephengyanbimpong.vercel.app/assets/images/logo.png">
+        content="I build the systems organisations run on: production platforms, AI integrations and automation.">
+    <meta property="twitter:image" content="https://stephengyanbimpong.vercel.app/assets/images/og-image.jpg">
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Stephen Gyan Bimpong",
+        "url": "https://stephengyanbimpong.vercel.app/",
+        "jobTitle": "Systems Architect",
+        "worksFor": { "@type": "Organization", "name": "VeriTrack Systems", "url": "https://www.veritrack.cloud/" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Ghana Communication Technology University" },
+        "knowsAbout": ["Systems architecture", "AI integration", "Business process automation", "Workforce management systems"],
+        "sameAs": [
+            "https://linkedin.com/in/stephen-gyan-bimpong",
+            "https://x.com/_Stephen_Gyan",
+            "https://facebook.com/stephengyan.bimpong"
+        ]
+    }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,7 +61,7 @@
         rel="stylesheet">
 
     <!-- Styles -->
-    <link rel="stylesheet" href="assets/css/style.css?v=2.5">
+    <link rel="stylesheet" href="assets/css/style.css?v=3.5">
 </head>
 
 <body>
@@ -51,537 +70,529 @@
     <header>
         <div class="container">
             <a href="./" class="logo">
-                <img src="assets/images/logo.png" alt="Stephen Gyan Bimpong">
+                <img src="assets/images/logo-mark.png" alt="Stephen Gyan Bimpong" width="480" height="180">
             </a>
 
-            <nav>
+            <nav id="site-nav">
                 <ul>
                     <li><a href="./" class="active">Home</a></li>
                     <li><a href="about/">About</a></li>
-                    <li><a href="coaching/">Coaching</a></li>
-                    <li><a href="consulting/">Consulting</a></li>
-                    <li><a href="contact/">Contact</a></li>
-                    <li><a href="engage/" style="color: var(--accent-blue);">Engage</a></li>
+                    <li><a href="consulting/">Services</a></li>
+                    <li><a href="coaching/">Training</a></li>
+                    <li><a href="#veritrack">VeriTrack</a></li>
+                    <li><a href="contact/" class="nav-cta-link">Work With Me</a></li>
                 </ul>
             </nav>
 
-            <div class="menu-toggle" aria-label="Toggle Navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+            <button type="button" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero">
         <div class="container hero-grid">
             <div class="hero-content">
-                <span class="eyebrow">Systems Architect • Public Speaker • CEO @ VeriTrack Systems</span>
-                <h1 class="text-gradient typing-cursor" id="hero-typewriter" style="min-height: 2.4em;"></h1>
+                <h1 class="text-gradient">I build the systems organisations run on.</h1>
                 <p class="mt-2">
-                    I design, build, and scale reliable systems while training individuals and teams to develop the
-                    capacity to compete globally.
+                    I'm Stephen Gyan Bimpong, a systems architect and the founder of VeriTrack. For over five years
+                    I've designed, built and run production platforms, and today I help organisations replace manual
+                    operations with reliable software, automation and AI.
                 </p>
                 <div class="hero-actions">
-                    <a href="contact/" class="btn btn-primary">
-                        <span class="desktop-text">Book Stephen</span>
-                        <span class="mobile-text">Book Me</span>
-                    </a>
-                    <a href="engage/" class="btn btn-outline">
-                        <span class="desktop-text">Request Strategy Session</span>
-                        <span class="mobile-text">Strategy</span>
+                    <a href="contact/?type=project" class="btn btn-primary">Start a project</a>
+                    <a href="https://calendly.com/info-veritrack/30min" target="_blank" rel="noopener"
+                        class="btn btn-outline">
+                        <span class="desktop-text">Book a VeriTrack demo</span>
+                        <span class="mobile-text">VeriTrack demo</span>
                     </a>
                 </div>
+                <ul class="hero-proof">
+                    <li>Founder &amp; CEO, VeriTrack Systems</li>
+                    <li>BSc Computer Science, GCTU</li>
+                    <li>1st place, ATF AI Challenge</li>
+                </ul>
             </div>
             <div class="hero-image-wrapper">
-                <img src="assets/images/stephengyanbimpong.png" alt="Stephen Gyan Bimpong" class="hero-image">
+                <img src="assets/images/stephengyan-hero.png" alt="Stephen Gyan Bimpong" class="hero-image"
+                    width="725" height="900" fetchpriority="high">
                 <div class="hero-blob"></div>
             </div>
         </div>
     </section>
 
-    <!-- Engagements Carousel -->
+    <!-- Proof in numbers -->
+    <section class="stats-section">
+        <div class="container">
+            <dl class="stats-grid">
+                <div class="stat">
+                    <dt class="stat-label">check-ins verified on VeriTrack</dt>
+                    <dd class="stat-value">219,200+</dd>
+                </div>
+                <div class="stat">
+                    <dt class="stat-label">branches across 25+ sectors run on VeriTrack</dt>
+                    <dd class="stat-value">500+</dd>
+                </div>
+                <div class="stat">
+                    <dt class="stat-label">years building production systems</dt>
+                    <dd class="stat-value">5+</dd>
+                </div>
+                <div class="stat">
+                    <dt class="stat-label">ATF AI Challenge, leading a team of five</dt>
+                    <dd class="stat-value">1st place</dd>
+                </div>
+            </dl>
+        </div>
+    </section>
+
+    <!-- Clients, partners and stages -->
     <section
         style="background: var(--bg-body); padding: var(--spacing-lg) 0; overflow: hidden; border-bottom: 1px solid var(--border-subtle);">
         <div class="container text-center" style="margin-bottom: 2rem;">
-            <span class="eyebrow" style="color: var(--text-muted);">Trusted By & Engagements</span>
+            <p class="marquee-label">Clients, partners and stages</p>
         </div>
         <div class="carousel-container">
             <div class="carousel-track">
-                <!-- Duplicate slides for infinite scroll effect (handled in CSS/JS) -->
-                <div class="carousel-slide">
-                    <span>Africa Tech Summit</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>JR Fleet Solutions</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>VeriTrack Systems</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>FinTech Week</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>TechJam</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>Google for Startups</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>RexDelivery GH LTD</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>Prince Okoampah</span>
-                </div>
-                <!-- Cloning for seamless loop -->
-                <div class="carousel-slide">
-                    <span>Africa Tech Summit</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>JR Fleet Solutions</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>VeriTrack Systems</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>FinTech Week</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>TechJam</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>Google for Startups</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>RexDelivery GH LTD</span>
-                </div>
-                <div class="carousel-slide">
-                    <span>Prince Okoampah</span>
-                </div>
+                <div class="carousel-slide"><span>Kamak Paperless</span></div>
+                <div class="carousel-slide"><span>GTI Fleet</span></div>
+                <div class="carousel-slide"><span>Borla Boys</span></div>
+                <div class="carousel-slide"><span>The Experts Hub Africa</span></div>
+                <div class="carousel-slide"><span>Ghana Institution of Engineering</span></div>
+                <div class="carousel-slide"><span>techX Ghana Summit</span></div>
+                <div class="carousel-slide"><span>Africa Tech Summit</span></div>
+                <div class="carousel-slide"><span>Google for Startups</span></div>
+                <div class="carousel-slide"><span>RexDelivery GH</span></div>
+                <div class="carousel-slide"><span>JR Fleet Solutions</span></div>
+                <div class="carousel-slide"><span>FinTech Week</span></div>
+                <!-- Duplicate set for a seamless loop -->
+                <div class="carousel-slide" aria-hidden="true"><span>Kamak Paperless</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>GTI Fleet</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>Borla Boys</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>The Experts Hub Africa</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>Ghana Institution of Engineering</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>techX Ghana Summit</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>Africa Tech Summit</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>Google for Startups</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>RexDelivery GH</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>JR Fleet Solutions</span></div>
+                <div class="carousel-slide" aria-hidden="true"><span>FinTech Week</span></div>
             </div>
         </div>
     </section>
 
-    <!-- Credibility Block -->
-    <section style="background: var(--bg-surface); padding: var(--spacing-lg) 0;">
+    <!-- VeriTrack -->
+    <section id="veritrack" class="veritrack-section">
         <div class="container">
-            <div class="grid-3 text-center">
-                <div>
-                    <h3 class="text-accent">Execution</h3>
-                    <p style="margin: 0 auto;">Focused on real-world systems deployment, not just theory.</p>
+            <div class="vt-grid">
+                <div class="vt-copy">
+                    <h2>VeriTrack: attendance you can prove.</h2>
+                    <p>
+                        I founded VeriTrack because organisations were paying for hours nobody worked. Staff check in
+                        on their own phones with a live photo and GPS. A check-in only counts when the face, the place
+                        and the time agree, and liveness detection rejects a held-up photo, so nobody can sign in for
+                        an absent colleague.
+                    </p>
+                    <p>
+                        Managers see every branch live, and payroll gets weekly and monthly reports it can trust,
+                        so admin teams get back the hours they used to spend reconciling attendance by hand.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="https://calendly.com/info-veritrack/30min" target="_blank" rel="noopener"
+                            class="btn btn-primary">Book a 30-minute demo</a>
+                        <a href="https://www.veritrack.cloud/contact?intent=deploy" target="_blank" rel="noopener"
+                            class="btn btn-outline">Deploy VeriTrack</a>
+                    </div>
                 </div>
-                <div>
-                    <h3 class="text-accent">Architecture</h3>
-                    <p style="margin: 0 auto;">Designing secure, scalable, and maintainable enterprise platforms.</p>
-                </div>
-                <div>
-                    <h3 class="text-accent">Mentorship</h3>
-                    <p style="margin: 0 auto;">Moving aspiring engineers from tutorials to professional impact.</p>
-                </div>
+
+                <figure class="vt-media">
+                    <a href="https://www.veritrack.cloud/" target="_blank" rel="noopener" class="framed-image">
+                        <img src="assets/images/projects/veritrack.jpg"
+                            alt="VeriTrack landing page: Stop paying for hours nobody worked." width="1200"
+                            height="650" loading="lazy" decoding="async">
+                    </a>
+                    <figcaption>
+                        <ul class="hero-proof">
+                            <li>Certified by Ghana's Data Protection Commission</li>
+                            <li>No extra hardware</li>
+                            <li>Ready in 48 hours</li>
+                        </ul>
+                    </figcaption>
+                </figure>
             </div>
+
+            <ul class="vt-stats">
+                <li><strong>219,200+</strong>check-ins verified</li>
+                <li><strong>500+</strong>branches geofenced</li>
+                <li><strong>25+</strong>sectors</li>
+                <li><strong>20+</strong>organisations</li>
+            </ul>
         </div>
     </section>
 
-    </section>
-
-    <!-- Authoritative Article -->
+    <!-- Point of view -->
     <section>
         <div class="container">
             <div class="grid-2">
                 <div class="authoritative-content">
-                    <span class="eyebrow">The Intersection</span>
                     <h2 class="text-gradient">Most people talk about<br>digital transformation.</h2>
-                    <h3 class="text-white mt-1">Stephen Gyan builds the infrastructure that survives it.</h3>
+                    <p class="lead-line">I build the infrastructure that survives it.</p>
 
                     <p class="mt-2">
-                        Many operate at the level of tools, trends, and surface metrics. Stephen operates where systems
-                        are architected, automation replaces inefficiency, and decisions carry operational consequences.
+                        Tools and trends are easy to buy. Whether they work depends on the layer underneath: how
+                        your systems are designed, how data moves between them, and what happens when usage grows
+                        tenfold.
                     </p>
 
-                    <p>
-                        As <strong>CEO of VeriTrack Systems</strong>, he doesn’t theorize about workforce digitization —
-                        he engineers platforms that track, optimize, and scale real organizations. As a <strong>Systems
-                            Architect</strong>, he designs technology that performs under pressure, not just in
-                        presentations. As an <strong>AI Integrations & Automations expert</strong>, he helps
-                        institutions eliminate repetitive processes and replace them with intelligent workflows that
-                        compound value.
-                    </p>
-
-                    <p style="margin-top: 1.5rem; font-weight: 600;">Consider this:</p>
-                    <ul style="list-style: none; padding: 0; margin-top: 0.5rem;">
-                        <li style="margin-bottom: 0.5rem;">❌ When attendance systems fail, payroll errors follow.</li>
-                        <li style="margin-bottom: 0.5rem;">❌ When APIs are poorly designed, integrations collapse.</li>
-                        <li style="margin-bottom: 0.5rem;">❌ When AI is added without structure, automation becomes
-                            chaos.</li>
+                    <ul class="failure-list">
+                        <li>When attendance systems fail, payroll errors follow.</li>
+                        <li>When APIs are poorly designed, integrations collapse.</li>
+                        <li>When AI is added without structure, automation becomes chaos.</li>
                     </ul>
 
-                    <p class="mt-2">
-                        Stephen works where those failures are prevented — at the architectural layer.
-                    </p>
-
                     <p>
-                        His experience spans platform development, enterprise workflow automation, API-driven
-                        ecosystems, AI-assisted decision systems, and scalable infrastructure. He works with leaders who
-                        understand that technology is not about features — it’s about leverage.
+                        That is the layer I work at. As a founder, I run my own platform in production. As an
+                        architect, I design platforms for clients. As a trainer, I help teams adopt AI without
+                        creating new problems.
                     </p>
 
-                    <p>
-                        While many chase the next framework, serious organizations invest in clarity, structure, and
-                        long-term architectural advantage. They know modern technical failure is rarely about effort —
-                        it’s about flawed system design.
-                    </p>
+                    <blockquote class="pull-quote">
+                        I speak about these problems publicly.<br>
+                        I design the solutions privately.<br>
+                        I execute them operationally.
+                    </blockquote>
 
-                    <div style="margin-top: 2rem; padding-left: 1.5rem; border-left: 2px solid var(--accent-blue);">
-                        <p style="font-weight: 500; color: var(--text-primary);">
-                            Stephen speaks about these realities publicly.<br>
-                            He architects solutions privately.<br>
-                            He executes them operationally.
-                        </p>
-                    </div>
-
-                    <p style="margin-top: 2rem;">
-                        The real question isn’t whether you can adopt another tool.<br>
-                        <span class="text-accent" style="font-size: 1.1em; font-weight: 600;">It’s whether your
-                            systems are designed to survive scale.</span>
-                    </p>
-
-                    <p class="mt-1">
-                        Some professionals implement software. Others design systems that outlast them.
-                    </p>
-
-                    <p class="mt-2" style="font-size: 1.2rem; font-weight: bold;">Which one are you building?</p>
-
-                    <div style="margin-top: 2rem;">
-                        <a href="engage/" class="btn btn-primary">Start Transformation</a>
-                    </div>
+                    <a href="contact/?type=advisory" class="btn btn-primary">Talk through your system</a>
                 </div>
 
                 <div class="authoritative-image">
-                    <img src="assets/images/InPerson/speaking at gaec.jpeg" alt="Stephen Gyan Speaking at GAEC">
+                    <img src="assets/images/InPerson/speaking at gaec.jpeg" alt="Stephen Gyan Bimpong speaking at GAEC"
+                        width="806" height="1280" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Services Overview -->
+    <!-- Services -->
     <section>
         <div class="container">
-            <div style="margin-bottom: var(--spacing-lg);">
-                <h2>Areas of Impact</h2>
-                <div style="width: 60px; height: 3px; background: var(--accent-blue);"></div>
+            <div class="section-intro">
+                <h2>What I do for organisations</h2>
+                <div class="section-bar"></div>
+                <p class="mt-1">Three ways to work with me, from a one-off audit to a full build.</p>
             </div>
 
             <div class="grid-3">
-                <!-- Service 1 -->
                 <div class="card">
-                    <div class="card-icon">🎙️</div>
-                    <h3>Public Speaking</h3>
-                    <p>Delivering high-impact keynotes and workshops on Systems Thinking, AI, and Career Strategy for
-                        tech ecosystems.</p>
-                    <a href="contact/" class="text-accent" style="display: block; margin-top: 1rem;">Book for Event
-                        &rarr;</a>
+                    <div class="card-icon" aria-hidden="true">🏗️</div>
+                    <h3>Systems architecture &amp; builds</h3>
+                    <p>I design and build platforms end to end, from the data model and APIs to integrations and cloud
+                        infrastructure, so you can grow without a rewrite.</p>
+                    <a href="consulting/" class="card-link">See services &rarr;</a>
                 </div>
 
-                <!-- Service 2 -->
                 <div class="card">
-                    <div class="card-icon">🏗️</div>
-                    <h3>Systems Architecture</h3>
-                    <p>Advising on scalable backends, API orchestration, and AI-enabled workflows for startups and
-                        enterprises.</p>
-                    <a href="consulting/" class="text-accent" style="display: block; margin-top: 1rem;">View
-                        Advisory Services &rarr;</a>
+                    <div class="card-icon" aria-hidden="true">⚙️</div>
+                    <h3>AI integration &amp; automation</h3>
+                    <p>I find the repetitive work in your operations and replace it with automated workflows and AI
+                        assistants, wired into the tools you already use.</p>
+                    <a href="consulting/" class="card-link">How it works &rarr;</a>
                 </div>
 
-                <!-- Service 3 -->
                 <div class="card">
-                    <div class="card-icon">🎯</div>
-                    <h3>Product Strategy</h3>
-                    <p>Aligning technology decisions with business goals to ensure long-term growth and reduced
-                        technical debt.</p>
-                    <a href="consulting/" class="text-accent" style="display: block; margin-top: 1rem;">See How I
-                        Work &rarr;</a>
+                    <div class="card-icon" aria-hidden="true">🎓</div>
+                    <h3>Team training</h3>
+                    <p>I train engineering and operations teams to use AI and modern software practice in their real
+                        work. Most recently: 30+ professionals at the Ghana Institution of Engineering.</p>
+                    <a href="coaching/" class="card-link">Training for teams &rarr;</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Selected Projects -->
+    <!-- Selected Work -->
     <section>
         <div class="container">
-            <div style="margin-bottom: var(--spacing-lg);">
-                <h2>Selected Projects</h2>
-                <div style="width: 60px; height: 3px; background: var(--accent-blue);"></div>
-                <p class="mt-1">A showcase of platforms, systems, and initiatives I've architected or led.</p>
+            <div class="section-intro">
+                <h2>Selected work</h2>
+                <div class="section-bar"></div>
+                <p class="mt-1">Platforms I've designed and built for clients, and products I run myself.</p>
             </div>
 
             <div class="grid-3">
-                <!-- Project 1: VeriTrack -->
                 <div class="project-card">
                     <div class="project-preview">
-                        <img src="assets/images/projects/veritrack.png" alt="VeriTrack Systems"
-                            style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="assets/images/projects/kalert.jpg" alt="Kalert website: Send SMS, Email and WhatsApp at scale"
+                            width="1000" height="400" loading="lazy" decoding="async">
                         <div class="project-overlay"></div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">VeriTrack Systems</h3>
-                        <p class="project-desc">AI-powered workforce attendance and tracking system using QR codes and
-                            liveliness checks for enterprise security.</p>
-                        <a href="http://www.veritrack.cloud/" target="_blank" class="project-link">Visit Platform
-                            &rarr;</a>
+                        <span class="project-tag">Client</span>
+                        <h3 class="project-title">Kalert</h3>
+                        <p class="project-desc">Multi-channel messaging platform for SMS, email and WhatsApp that I built
+                            and deployed for Kamak Paperless. It now powers messaging for many organisations, and I
+                            trained their team to run it.</p>
+                        <a href="https://kalert.net/" target="_blank" rel="noopener" class="project-link">Visit
+                            platform &rarr;</a>
                     </div>
                 </div>
 
-                <!-- Project 2: FinanceGuard -->
                 <div class="project-card">
                     <div class="project-preview">
-                        <img src="assets/images/projects/financeguard.png" alt="FinanceGuard"
-                            style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="assets/images/projects/gtifleet.jpg" alt="GTI Fleet sign-in screen" width="1000"
+                            height="541" loading="lazy" decoding="async">
                         <div class="project-overlay"></div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">FinanceGuard</h3>
-                        <p class="project-desc">Comprehensive personal financial management application for tracking
-                            income, expenses, and budgeting goals.</p>
-                        <a href="https://financeguard.vercel.app/" target="_blank" class="project-link">View App
-                            &rarr;</a>
+                        <span class="project-tag">Client</span>
+                        <h3 class="project-title">GTI Fleet</h3>
+                        <p class="project-desc">Fleet management platform for GTI Holding, bringing vehicles, drivers,
+                            maintenance and compliance into one system.</p>
+                        <a href="https://fleet.gtiholding.com/" target="_blank" rel="noopener"
+                            class="project-link">View platform &rarr;</a>
                     </div>
                 </div>
 
-                <!-- Project 3: Auralis AI -->
                 <div class="project-card">
                     <div class="project-preview">
-                        <img src="assets/images/projects/auralisai.png" alt="Auralis AI"
-                            style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="assets/images/projects/borlaboys.jpg" alt="Borla Boys website" width="1000"
+                            height="541" loading="lazy" decoding="async">
                         <div class="project-overlay"></div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Auralis AI</h3>
-                        <p class="project-desc">Advanced AI agents directory and platform showcasing next-gen autonomous
-                            systems.</p>
-                        <a href="https://auralis-ai.vercel.app/" target="_blank" class="project-link">Explore AI
-                            &rarr;</a>
+                        <span class="project-tag">Client</span>
+                        <h3 class="project-title">Borla Boys</h3>
+                        <p class="project-desc">The digital platform behind an Accra waste-management company:
+                            custom collection plans, scan-confirmed pickups, customer accounts and cashless payments.
+                        </p>
+                        <a href="https://www.borlaboyz.com/" target="_blank" rel="noopener" class="project-link">Visit
+                            site &rarr;</a>
                     </div>
                 </div>
 
-                <!-- Project 4: TechJam Arena -->
                 <div class="project-card">
                     <div class="project-preview">
-                        <img src="assets/images/projects/techjam.png" alt="TechJam Arena"
-                            style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="assets/images/projects/experthub.jpg" alt="The Experts Hub Africa website"
+                            width="1000" height="541" loading="lazy" decoding="async">
                         <div class="project-overlay"></div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">TechJam Arena</h3>
-                        <p class="project-desc">Ghana’s ultimate tech-culture festival hub. Fusing technology, gaming,
-                            and creativity in one immersive experience.</p>
-                        <a href="https://techjam-arena.vercel.app/" target="_blank" class="project-link">Visit Festival
-                            &rarr;</a>
+                        <span class="project-tag">Client</span>
+                        <h3 class="project-title">The Experts Hub Africa</h3>
+                        <p class="project-desc">Application platform for overseas work, study and travel that guides
+                            applicants stage by stage, with document checks and support built in.</p>
+                        <a href="https://www.theexperthubafrica.com/" target="_blank" rel="noopener"
+                            class="project-link">Visit site &rarr;</a>
                     </div>
                 </div>
 
-                <!-- Project 5: Confyd Online -->
                 <div class="project-card">
                     <div class="project-preview">
-                        <img src="assets/images/projects/confydonline.png" alt="Confyd Online"
-                            style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="assets/images/projects/neuroflow.jpg" alt="NeuroFlow" width="1000" height="540"
+                            loading="lazy" decoding="async">
                         <div class="project-overlay"></div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Confyd Online</h3>
-                        <p class="project-desc">A safe, anonymous digital space for mental wellness, storytelling, and
-                            community support without judgment.</p>
-                        <a href="https://confydonline.com/" target="_blank" class="project-link">Visit Site &rarr;</a>
+                        <span class="project-tag">1st place, ATF AI Challenge</span>
+                        <h3 class="project-title">NeuroFlow</h3>
+                        <p class="project-desc">AI-powered hospital queue management that shortens patient wait
+                            times. I led the team of five that won the ATF AI Challenge with it.</p>
+                        <a href="https://atfchallenge2025-frontend.vercel.app/" target="_blank" rel="noopener"
+                            class="project-link">View prototype &rarr;</a>
                     </div>
                 </div>
 
-                <!-- Project 6: TradingHour Academy -->
                 <div class="project-card">
                     <div class="project-preview">
-                        <img src="assets/images/projects/tradinghour.png" alt="TradingHour Academy"
-                            style="width: 100%; height: 100%; object-fit: cover;">
+                        <img src="assets/images/projects/commandant.jpg" alt="Commandant" width="1000" height="540"
+                            loading="lazy" decoding="async">
                         <div class="project-overlay"></div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">TradingHour Academy</h3>
-                        <p class="project-desc">Educational platform for mastering financial markets, technical
-                            analysis, and trading strategies.</p>
-                        <a href="https://thetradinghouracademy.live/" target="_blank" class="project-link">Learn More
-                            &rarr;</a>
-                    </div>
-                </div>
-
-                <!-- Project 7: ATF Challenge (NeuroFlow) -->
-                <div class="project-card">
-                    <div class="project-preview">
-                        <img src="assets/images/projects/neuroflow.png" alt="NeuroFlow"
-                            style="width: 100%; height: 100%; object-fit: cover;">
-                        <div class="project-overlay"></div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">NeuroFlow (ATF Challenge)</h3>
-                        <p class="project-desc">AI-powered hospital queue management system designed to optimize patient
-                            flow and reduce wait times.</p>
-                        <a href="https://atfchallenge2025-frontend.vercel.app/" target="_blank"
-                            class="project-link">View Prototype &rarr;</a>
-                    </div>
-                </div>
-
-                <!-- Project 8: SmartLink Bundles -->
-                <div class="project-card">
-                    <div class="project-preview">
-                        <img src="assets/images/projects/bundlehouse.png" alt="SmartLink Bundles"
-                            style="width: 100%; height: 100%; object-fit: cover;">
-                        <div class="project-overlay"></div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">SmartLink Connect</h3>
-                        <p class="project-desc">Efficient data bundle management and distribution portal for seamless
-                            connectivity services.</p>
-                        <a href="http://smartlinkco.github.io/connect/bundles/" target="_blank" class="project-link">Get
-                            Connected &rarr;</a>
-                    </div>
-                </div>
-
-                <!-- Project 9: SmartAgriLink -->
-                <div class="project-card">
-                    <div class="project-preview">
-                        <img src="assets/images/projects/smartagrilink.png" alt="SmartAgriLink"
-                            style="width: 100%; height: 100%; object-fit: cover;">
-                        <div class="project-overlay"></div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">SmartAgriLink</h3>
-                        <p class="project-desc">Digital agriculture platform connecting farmers with markets, resources,
-                            and data-driven insights.</p>
-                        <a href="https://smartagrilink.vercel.app/" target="_blank" class="project-link">Visit Platform
-                            &rarr;</a>
-                    </div>
-                </div>
-
-                <!-- Project 10: Commandant -->
-                <div class="project-card">
-                    <div class="project-preview">
-                        <img src="assets/images/projects/commandant.png" alt="Commandant"
-                            style="width: 100%; height: 100%; object-fit: cover;">
-                        <div class="project-overlay"></div>
-                    </div>
-                    <div class="project-content">
+                        <span class="project-tag">My product</span>
                         <h3 class="project-title">Commandant</h3>
-                        <p class="project-desc">The enterprise access control and administration portal for VeriTrack
-                            systems, managing security and reporting.</p>
-                        <a href="https://commandant.veritrack.cloud/" target="_blank" class="project-link">Access Portal
-                            &rarr;</a>
+                        <p class="project-desc">The access-control and reporting portal for VeriTrack, giving
+                            leadership one view of every site.</p>
+                        <a href="https://commandant.veritrack.cloud/" target="_blank" rel="noopener"
+                            class="project-link">Open portal &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview">
+                        <img src="assets/images/projects/smartagrilink.jpg" alt="SmartAgriLink" width="1000"
+                            height="540" loading="lazy" decoding="async">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">My product</span>
+                        <h3 class="project-title">SmartAgriLink</h3>
+                        <p class="project-desc">Digital agriculture platform connecting farmers with markets,
+                            resources and data-driven insights.</p>
+                        <a href="https://smartagrilink.vercel.app/" target="_blank" rel="noopener"
+                            class="project-link">Visit platform &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview">
+                        <img src="assets/images/projects/auralisai.jpg" alt="Auralis AI" width="1000" height="540"
+                            loading="lazy" decoding="async">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">My product</span>
+                        <h3 class="project-title">Auralis AI</h3>
+                        <p class="project-desc">Directory and showcase platform for AI agents and autonomous systems.
+                        </p>
+                        <a href="https://auralis-ai.vercel.app/" target="_blank" rel="noopener"
+                            class="project-link">Explore &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview">
+                        <img src="assets/images/projects/confydonline.jpg" alt="Confyd Online" width="1000"
+                            height="540" loading="lazy" decoding="async">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Client</span>
+                        <h3 class="project-title">Confyd Online</h3>
+                        <p class="project-desc">A safe, anonymous space for mental wellness, storytelling and
+                            community support.</p>
+                        <a href="https://confydonline.com/" target="_blank" rel="noopener" class="project-link">Visit
+                            site &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview">
+                        <img src="assets/images/projects/tradinghour.jpg" alt="TradingHour Academy" width="1000"
+                            height="540" loading="lazy" decoding="async">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Client</span>
+                        <h3 class="project-title">TradingHour Academy</h3>
+                        <p class="project-desc">Learning platform for financial markets, technical analysis and
+                            trading strategy.</p>
+                        <a href="https://thetradinghouracademy.live/" target="_blank" rel="noopener"
+                            class="project-link">Visit site &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview">
+                        <img src="assets/images/projects/financeguard.jpg" alt="FinanceGuard" width="1000"
+                            height="540" loading="lazy" decoding="async">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">My product</span>
+                        <h3 class="project-title">FinanceGuard</h3>
+                        <p class="project-desc">Personal finance app for tracking income, expenses and budget goals.
+                        </p>
+                        <a href="https://financeguard.vercel.app/" target="_blank" rel="noopener"
+                            class="project-link">View app &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-preview">
+                        <img src="assets/images/projects/techjam.jpg" alt="TechJam Arena" width="1000" height="540"
+                            loading="lazy" decoding="async">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">My product</span>
+                        <h3 class="project-title">TechJam Arena</h3>
+                        <p class="project-desc">Hub for Ghana's tech-culture festival, bringing technology, gaming
+                            and creativity together.</p>
+                        <a href="https://techjam-arena.vercel.app/" target="_blank" rel="noopener"
+                            class="project-link">Visit festival &rarr;</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    </section>
-
-    <!-- In-Person Engagements Carousel -->
+    <!-- Speaking & Training (credibility) -->
     <section class="carousel-section">
         <div class="container">
-            <div
-                style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: var(--spacing-md);">
+            <div class="section-head-row">
                 <div>
-                    <h2>Speaking & Public Engagements</h2>
-                    <div style="width: 60px; height: 3px; background: var(--accent-blue);"></div>
-                    <p class="mt-1">Keynotes, panels, and mentorship across the African tech ecosystem.</p>
+                    <h2>On stage and in the boardroom</h2>
+                    <div class="section-bar"></div>
+                    <p class="mt-1">
+                        I share what I learn from building systems: a stage at techX Ghana Summit in front of 500+
+                        people, AI adoption training for 30+ professionals at the Ghana Institution of Engineering
+                        (and a seat in their board meeting afterwards), and 1st place at the ATF AI Challenge.
+                    </p>
+                    <a href="contact/?type=speaking" class="card-link">Invite me to speak or train your team &rarr;</a>
                 </div>
                 <div class="carousel-controls">
                     <button id="prevBtn" class="control-btn" aria-label="Previous">&larr;</button>
-                    <button id="pauseBtn" class="control-btn" aria-label="Pause/Resume">⏸</button>
+                    <button id="pauseBtn" class="control-btn" aria-label="Pause carousel" aria-pressed="false">⏸</button>
                     <button id="nextBtn" class="control-btn" aria-label="Next">&rarr;</button>
                 </div>
             </div>
-
             <div class="carousel-wrapper" id="inPersonWrapper">
                 <div class="carousel-track-js" id="inPersonTrack">
                     <!-- Images -->
-                    <div class="in-person-item"><img
-                            src="assets/images/InPerson/IEEE invitation flyer with my image.jpeg" alt="IEEE Event">
+                    <div class="in-person-item"><img src="assets/images/InPerson/IEEE invitation flyer with my image.jpeg" alt="IEEE Event" width="640" height="640" loading="lazy" decoding="async">
                     </div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/speaking at atf landscape.jpeg"
-                            alt="ATF Speaking"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/speaking at korlebu on neuroflow.jpeg"
-                            alt="Korle Bu NeuroFlow"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/winners at atf ai challenge.jpeg"
-                            alt="ATF Winners"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/with chemcode at mall.jpeg"
-                            alt="ChemCode"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/with ella at google office.jpeg"
-                            alt="Google Office Ella"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/with ella at phinies.jpeg"
-                            alt="Phinies Ella"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/with felix at google office.jpeg"
-                            alt="Google Office Felix"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/with mr joshua at googles office.jpeg"
-                            alt="Google Office Joshua"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/with phinies at phinies.jpeg"
-                            alt="Phinies"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/with presto.jpeg" alt="Presto"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/arms folded portrait.jpeg"
-                            alt="Portrait"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/at ugcc podium full.jpeg"
-                            alt="UGCC Podium"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/dynamicscon landscape.jpeg"
-                            alt="DynamicsCon"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/explaining at phinies.jpeg"
-                            alt="Phinies Presentation"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/ghie presentation portrait.jpeg"
-                            alt="GHIE Presentation"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/group pic with rexdelivery.jpeg"
-                            alt="RexDelivery Group"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/hands down at demo friday.jpeg"
-                            alt="Demo Friday"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/hands up at demo friday.jpeg"
-                            alt="Demo Friday Speaking"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/in the awards showcase.jpeg"
-                            alt="Awards Showcase"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/looking aside at the octagon.jpeg"
-                            alt="The Octagon"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/looking up with coat of arms.jpeg"
-                            alt="Coat of Arms"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/me at a public speaking event.jpeg"
-                            alt="Public Speaking"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/me introducing myself.jpeg"
-                            alt="Introduction"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/networking at dynamics con.jpeg"
-                            alt="Networking"></div>
-                    <div class="in-person-item"><img
-                            src="assets/images/InPerson/phinies presentation with ella and felix.jpeg"
-                            alt="Presentation Team"></div>
-                    <div class="in-person-item"><img src="assets/images/InPerson/side look at phinies.jpeg"
-                            alt="Phinies Side"></div>
-                    <div class="in-person-item"><img
-                            src="assets/images/InPerson/speaking at atf challenge portrait.jpeg" alt="ATF Challenge">
+                    <div class="in-person-item"><img src="assets/images/InPerson/speaking at atf landscape.jpeg" alt="ATF Speaking" width="1080" height="608" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/speaking at korlebu on neuroflow.jpeg" alt="Korle Bu NeuroFlow" width="1137" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/winners at atf ai challenge.jpeg" alt="ATF Winners" width="853" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/with chemcode at mall.jpeg" alt="ChemCode" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/with ella at google office.jpeg" alt="Google Office Ella" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/with ella at phinies.jpeg" alt="Phinies Ella" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/with felix at google office.jpeg" alt="Google Office Felix" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/with mr joshua at googles office.jpeg" alt="Google Office Joshua" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/with phinies at phinies.jpeg" alt="Phinies" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/with presto.jpeg" alt="Presto" width="360" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/arms folded portrait.jpeg" alt="Portrait" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/at ugcc podium full.jpeg" alt="UGCC Podium" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/dynamicscon landscape.jpeg" alt="DynamicsCon" width="960" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/explaining at phinies.jpeg" alt="Phinies Presentation" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/ghie presentation portrait.jpeg" alt="GHIE Presentation" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/group pic with rexdelivery.jpeg" alt="RexDelivery Group" width="853" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/hands down at demo friday.jpeg" alt="Demo Friday" width="960" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/hands up at demo friday.jpeg" alt="Demo Friday Speaking" width="960" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/in the awards showcase.jpeg" alt="Awards Showcase" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/looking aside at the octagon.jpeg" alt="The Octagon" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/looking up with coat of arms.jpeg" alt="Coat of Arms" width="512" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/me at a public speaking event.jpeg" alt="Public Speaking" width="881" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/me introducing myself.jpeg" alt="Introduction" width="426" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/networking at dynamics con.jpeg" alt="Networking" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/phinies presentation with ella and felix.jpeg" alt="Presentation Team" width="480" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/side look at phinies.jpeg" alt="Phinies Side" width="457" height="640" loading="lazy" decoding="async"></div>
+                    <div class="in-person-item"><img src="assets/images/InPerson/speaking at atf challenge portrait.jpeg" alt="ATF Challenge" width="360" height="640" loading="lazy" decoding="async">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Executive Testimonials -->
+    <!-- Testimonials -->
     <section class="testimonial-section">
         <div class="container text-center">
-            <span class="eyebrow">Endorsements</span>
-            <h2 style="margin-bottom: 1rem;">What Leaders Are Saying</h2>
-            <div style="width: 60px; height: 3px; background: var(--accent-blue); margin: 0 auto;"></div>
+            <h2 style="margin-bottom: 1rem;">What clients and partners say</h2>
+            <div class="section-bar" style="margin: 0 auto;"></div>
         </div>
 
         <div class="testimonial-container">
             <div class="testimonial-track" id="testimonialTrack">
-                <!-- Slide 1 -->
                 <div class="testimonial-card active">
-                    <div class="t-quote-icon">“</div>
+                    <div class="t-quote-icon" aria-hidden="true">“</div>
                     <p class="t-text">Stephen's ability to translate complex architectural concepts into actionable
                         business strategies is unmatched. He transformed our entire customer interactions and retention
                         flow. And not to mention, his timing and availability👌🏽.</p>
                     <div class="t-author">
-                        <img src="https://ui-avatars.com/api/?name=Samuel+A&background=random" alt="Kwame"
-                            class="t-avatar">
+                        <img src="https://ui-avatars.com/api/?name=Samuel+A&background=random" alt="Samuel Owusu Ansah"
+                            class="t-avatar" width="48" height="48" loading="lazy">
                         <div class="t-info">
                             <span class="t-name">Samuel Owusu Ansah</span>
                             <span class="t-role">MD, <span class="t-company">LTE FLEET</span></span>
@@ -589,16 +600,29 @@
                     </div>
                 </div>
 
-                <!-- Slide 2 -->
-                <div class="testimonial-card active">
-                    <div class="t-quote-icon">“</div>
+                <div class="testimonial-card">
+                    <div class="t-quote-icon" aria-hidden="true">“</div>
+                    <p class="t-text">A visionary architect who builds for stability and scale. VeriTrack has been
+                        running seamlessly under his design since inception.</p>
+                    <div class="t-author">
+                        <img src="https://ui-avatars.com/api/?name=Felix+K&background=random" alt="Felix Kwesi Selassie"
+                            class="t-avatar" width="48" height="48" loading="lazy">
+                        <div class="t-info">
+                            <span class="t-name">Felix Kwesi Selassie</span>
+                            <span class="t-role">Operations Manager, <span class="t-company">VeriTrack</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="t-quote-icon" aria-hidden="true">“</div>
                     <p class="t-text">I am incredibly proud of you and your team 🫶🏽
                         You approach every opportunity and piece of advice with such zest and grace. These qualities
                         will continue to open doors to countless opportunities for you.
                         Congratulations on all your accomplishments! Many more to come👌🏽🔥</p>
                     <div class="t-author">
-                        <img src="https://ui-avatars.com/api/?name=Prince+O&background=random" alt="Kwame"
-                            class="t-avatar">
+                        <img src="https://ui-avatars.com/api/?name=Prince+O&background=random" alt="Prince Okoampah"
+                            class="t-avatar" width="48" height="48" loading="lazy">
                         <div class="t-info">
                             <span class="t-name">Prince Okoampah</span>
                             <span class="t-role">CEO, <span class="t-company">THE EXPERTS HUB AFRICA</span></span>
@@ -606,55 +630,44 @@
                     </div>
                 </div>
 
-                <!-- Slide 3 -->
                 <div class="testimonial-card">
-                    <div class="t-quote-icon">“</div>
+                    <div class="t-quote-icon" aria-hidden="true">“</div>
                     <p class="t-text">Beyond the technical side, Stephen genuinely cares about your growth. You feel
                         supported, accountable, and confident knowing someone with both technical depth and real-world
                         perspective is guiding you.</p>
                     <div class="t-author">
-                        <img src="https://ui-avatars.com/api/?name=Sarah+A&background=random" alt="Sarah"
-                            class="t-avatar">
+                        <img src="https://ui-avatars.com/api/?name=Sarah+A&background=random" alt="Sarah Appiah"
+                            class="t-avatar" width="48" height="48" loading="lazy">
                         <div class="t-info">
                             <span class="t-name">Sarah Appiah</span>
                             <span class="t-role">Web Developer, <span class="t-company">Coaching Client</span></span>
                         </div>
                     </div>
                 </div>
-
-                <!-- Slide 4 -->
-                <div class="testimonial-card">
-                    <div class="t-quote-icon">“</div>
-                    <p class="t-text">A visionary architect who builds for stability and scale. VeriTrack has been
-                        running seamlessly under his design since inception.</p>
-                    <div class="t-author">
-                        <img src="https://ui-avatars.com/api/?name=Felix+K&background=random" alt="David"
-                            class="t-avatar">
-                        <div class="t-info">
-                            <span class="t-name">Felix kwesi Selassie</span>
-                            <span class="t-role">Operations Manager, <span class="t-company">VeriTrack</span></span>
-                        </div>
-                    </div>
-                </div>
             </div>
 
-            <!-- Controls -->
             <div class="t-controls">
-                <button class="control-btn" id="t-prev">&larr;</button>
-                <div class="t-dots" id="t-dots">
-                    <!-- Dots injected by JS -->
-                </div>
-                <button class="control-btn" id="t-next">&rarr;</button>
+                <button class="control-btn" id="t-prev" aria-label="Previous testimonial">&larr;</button>
+                <div class="t-dots" id="t-dots"></div>
+                <button class="control-btn" id="t-next" aria-label="Next testimonial">&rarr;</button>
             </div>
         </div>
     </section>
 
-    <!-- Brief CTA -->
+    <!-- Closing CTA -->
     <section style="text-align: center;">
         <div class="container">
-            <h2>Ready to build serious systems?</h2>
-            <p style="margin: 0 auto 2rem auto;">Join a coaching program or request a consultation for your team.</p>
-            <a href="engage/" class="btn btn-primary">Start Now</a>
+            <h2>Have a system that needs to scale, or a process that needs automating?</h2>
+            <p style="margin: 0 auto 2rem auto;">Tell me what you're working on. I reply to every project enquiry
+                within 48 hours.</p>
+            <div class="hero-actions" style="justify-content: center;">
+                <a href="contact/?type=project" class="btn btn-primary">Start a project</a>
+                <a href="https://calendly.com/info-veritrack/30min" target="_blank" rel="noopener"
+                    class="btn btn-outline">
+                    <span class="desktop-text">Book a VeriTrack demo</span>
+                    <span class="mobile-text">VeriTrack demo</span>
+                </a>
+            </div>
         </div>
     </section>
 
@@ -665,58 +678,58 @@
             <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
                 <div>
                     <a href="./" class="logo">
-                        <img src="assets/images/logo.png" alt="Stephen Gyan Bimpong">
+                        <img src="assets/images/logo-mark.png" alt="Stephen Gyan Bimpong" width="480" height="180">
                     </a>
-                    <p style="margin-top: 1rem; font-size: 0.9rem;">Building Capacity. Architecting Systems.</p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;">Systems architect. Founder of VeriTrack.</p>
                 </div>
                 <div>
                     <h4 style="margin-bottom: 1rem;">Navigate</h4>
                     <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
                         <li><a href="about/" style="color: var(--text-secondary);">About</a></li>
-                        <li><a href="coaching/" style="color: var(--text-secondary);">Coaching</a></li>
-                        <li><a href="consulting/" style="color: var(--text-secondary);">Consulting</a></li>
-                        <li><a href="contact/" style="color: var(--text-secondary);">Contact</a></li>
-                        <li><a href="engage/" style="color: var(--accent-blue);">Engage (Hire)</a></li>
+                        <li><a href="consulting/" style="color: var(--text-secondary);">Services</a></li>
+                        <li><a href="coaching/" style="color: var(--text-secondary);">Training</a></li>
+                        <li><a href="#veritrack" style="color: var(--text-secondary);">VeriTrack</a></li>
+                        <li><a href="contact/" style="color: var(--accent-blue);">Work With Me</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 style="margin-bottom: 1rem;">Connect</h4>
                     <div class="social-icons">
-                        <a href="https://linkedin.com/in/stephen-gyan-bimpong" target="_blank" class="social-icon"
+                        <a href="https://linkedin.com/in/stephen-gyan-bimpong" target="_blank" rel="noopener" class="social-icon"
                             aria-label="LinkedIn">
                             <svg viewBox="0 0 24 24">
                                 <path
                                     d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
                             </svg>
                         </a>
-                        <a href="https://x.com/_Stephen_Gyan" target="_blank" class="social-icon"
+                        <a href="https://x.com/_Stephen_Gyan" target="_blank" rel="noopener" class="social-icon"
                             aria-label="X (Twitter)">
                             <svg viewBox="0 0 24 24">
                                 <path
                                     d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
                             </svg>
                         </a>
-                        <a href="https://facebook.com/stephengyan.bimpong" target="_blank" class="social-icon"
+                        <a href="https://facebook.com/stephengyan.bimpong" target="_blank" rel="noopener" class="social-icon"
                             aria-label="Facebook">
                             <svg viewBox="0 0 24 24">
                                 <path
                                     d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.791-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
                             </svg>
                         </a>
-                        <a href="https://instagram.com/smartlink_co_ltd" target="_blank" class="social-icon"
+                        <a href="https://instagram.com/smartlink_co_ltd" target="_blank" rel="noopener" class="social-icon"
                             aria-label="Instagram">
                             <svg viewBox="0 0 24 24">
                                 <path
                                     d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
                             </svg>
                         </a>
-                        <a href="https://t.me/deforexsp" target="_blank" class="social-icon" aria-label="Telegram">
+                        <a href="https://t.me/deforexsp" target="_blank" rel="noopener" class="social-icon" aria-label="Telegram">
                             <svg viewBox="0 0 24 24">
                                 <path
                                     d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
                             </svg>
                         </a>
-                        <a href="https://www.snapchat.com/add/deforexsp" target="_blank" class="social-icon"
+                        <a href="https://www.snapchat.com/add/deforexsp" target="_blank" rel="noopener" class="social-icon"
                             aria-label="Snapchat">
                             <svg viewBox="0 0 24 24">
                                 <path
@@ -728,21 +741,21 @@
                         <a href="mailto:mrgyan@veritrack.cloud" class="contact-info-link">
                             <span style="font-size: 1.25rem;">✉️</span> mrgyan@veritrack.cloud
                         </a>
-                        <span class="contact-info-link">
+                        <a href="tel:+233592548849" class="contact-info-link">
                             <span style="font-size: 1.25rem;">📞</span> 0592548849
-                        </span>
+                        </a>
                     </div>
                 </div>
             </div>
             <div
                 style="border-top: 1px solid var(--border-subtle); padding-top: 2rem; font-size: 0.85rem; color: var(--text-muted); text-align: center;">
                 &copy;
-                <script>document.write(new Date().getFullYear())</script> Stephen Gyan Bimpong. All rights reserved.
+                <span class="js-year">2026</span> Stephen Gyan Bimpong. All rights reserved.
             </div>
         </div>
     </footer>
 
-    <script src="assets/js/main.js?v=1.8"></script>
+    <script src="assets/js/main.js?v=3.3"></script>
 </body>
 
 </html>

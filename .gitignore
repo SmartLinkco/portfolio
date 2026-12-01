@@ -1,0 +1,5 @@
+.DS_Store
+**/.DS_Store
+
+# Separate project (deploys to smartlinkco.github.io/graduation), keep it out of the portfolio deploy
+graduation-invite/
