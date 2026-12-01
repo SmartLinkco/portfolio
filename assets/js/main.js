@@ -130,7 +130,7 @@ function initAnimations() {
         });
     }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
 
-    document.querySelectorAll('section > .container > *').forEach(el => {
+    document.querySelectorAll('section:not(.hero):not(.page-hero) > .container > *').forEach(el => {
         el.classList.add('reveal-init');
         observer.observe(el);
     });
