@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://www.stephengyanbimpong.com/graduation/">
 <meta property="og:title" content="You're invited · Stephen Gyan Bimpong's Graduation">
 <meta property="og:description" content="BSc Computer Science, First Class Honours · GCTU · Saturday, 12 December 2026. Tap to open your personal invitation.">
-<meta property="og:image" content="https://www.stephengyanbimpong.com/graduation/og-image.png">
+<meta property="og:image" content="https://www.stephengyanbimpong.com/graduation/og-invite.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -196,6 +196,8 @@
     margin: 0; font-family: var(--serif); font-weight: 600;
     font-size: clamp(48px, 13vw, 84px); line-height: .98; color: #fff;
   }
+  /* Focus lands here when the envelope opens; it isn't a control, so no ring */
+  h1:focus { outline: none; }
   .rule { display: flex; align-items: center; gap: 14px; }
   .rule i { width: 64px; height: 1px; background: var(--gold); }
   .rule b { width: 8px; height: 8px; background: var(--gold); transform: rotate(45deg); }
@@ -276,6 +278,7 @@
   .rsvp h2 { margin: 0 0 8px; font-family: var(--serif); font-weight: 600; font-size: 34px; }
   .rsvp p { margin: 0 0 22px; font-size: 14.5px; line-height: 1.6; color: #3A4460; }
   .rsvp .actions { justify-content: center; }
+  .btn[hidden], .actions[hidden] { display: none; }
   .rsvp .btn { border-color: var(--navy); color: var(--navy); }
   .rsvp .btn:hover { background: rgba(14,27,61,.07); }
   .rsvp .btn.solid { background: var(--navy); color: var(--ivory); }
@@ -339,7 +342,7 @@
 
       <div class="rule" aria-hidden="true"><i></i><b></b><i></i></div>
 
-      <p class="degree">Bachelor of Science in Computer Science</p>
+      <p class="degree">Bachelor of Science<br>in Computer Science</p>
       <p class="honours">FIRST CLASS HONOURS</p>
       <p class="uni">GHANA COMMUNICATION<br>TECHNOLOGY UNIVERSITY</p>
 
@@ -414,11 +417,14 @@
   <section class="rsvp" aria-labelledby="rsvp-title">
     <h2 id="rsvp-title">Will you join me?</h2>
     <p id="rsvp-line">Kindly let me know at your earliest convenience.</p>
-    <div class="actions">
+    <div class="actions" id="rsvp-actions">
       <a class="btn solid" id="rsvp-yes" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-        Joyfully accept
+        <span id="rsvp-yes-label">Joyfully accept</span>
       </a>
+      <!-- Shown only to after-party guests -->
+      <a class="btn" id="rsvp-ceremony" target="_blank" rel="noopener" hidden>Ceremony only</a>
+      <a class="btn" id="rsvp-party" target="_blank" rel="noopener" hidden>After-party only</a>
       <a class="btn" id="rsvp-no" target="_blank" rel="noopener">Regretfully decline</a>
     </div>
   </section>
@@ -431,7 +437,7 @@
 
 <script>
 /* =====================================================================
-   SETTINGS: edit these four lines, then commit.
+   SETTINGS: edit these lines, then commit.
    ===================================================================== */
 const CONFIG = {
   // Your WhatsApp number in international format, digits only (no +, no leading 0).
@@ -439,6 +445,8 @@ const CONFIG = {
   whatsapp: "233592548849",
   // RSVP deadline as you'd like it written, e.g. "Tuesday, 8 December". Leave "" to hide.
   rsvpBy: "Tuesday, 8 December",
+  // Same deadline as a date (YYYY-MM-DD). After this day the wording softens. Leave "" to never change it.
+  rsvpByDate: "2026-12-08",
   // After-party dress code, e.g. "Smart casual · white & gold". Leave "" to hide.
   // If you change it, also update the DESCRIPTION line in after-party.ics.
   dressCode: "Smart casual · white & gold",
@@ -581,13 +589,36 @@ const CONFIG = {
   document.addEventListener('keydown', ev => { if (ev.key === 'Escape') document.querySelectorAll('.cal-menu.open').forEach(m => m.classList.remove('open')); });
 
   // ---------- RSVP via WhatsApp ----------
-  if (CONFIG.rsvpBy) document.getElementById('rsvp-line').textContent = 'Kindly respond by ' + CONFIG.rsvpBy + '.';
+  // Wording follows the calendar: before the deadline, after it, and once the guest's last event has ended.
+  const rsvpTitle = document.getElementById('rsvp-title');
+  const rsvpLine = document.getElementById('rsvp-line');
+  const rsvpCloses = CONFIG.rsvpByDate ? Date.parse(CONFIG.rsvpByDate + 'T23:59:59Z') : Infinity;
+  const allOver = Date.parse('2026-12-12T' + (invitedToParty ? CONFIG.partyEnds : CONFIG.ceremonyEnds) + ':00Z');
+  function updateRsvp() {
+    const now = Date.now();
+    if (now >= allOver) {
+      rsvpTitle.textContent = 'Thank you';
+      rsvpLine.textContent = 'Thank you for being part of this milestone, whether you were there in person or celebrating from afar.';
+      document.getElementById('rsvp-actions').hidden = true;
+    } else if (now > rsvpCloses) {
+      rsvpLine.textContent = "Haven't replied yet? It's not too late. Please let me know as soon as you can.";
+    } else if (CONFIG.rsvpBy) {
+      rsvpLine.textContent = 'Kindly respond by ' + CONFIG.rsvpBy + '.';
+    }
+  }
+  updateRsvp();
+  setInterval(updateRsvp, 30000);
   const who = name || '[your name]';
-  const eventsText = invitedToParty ? 'the graduation ceremony and the after-party' : 'the graduation ceremony';
-  const yes = `Hi Stephen! This is ${who}. Congratulations! 🎓 I'm delighted to confirm I'll be at ${eventsText} on Saturday, 12 December.`;
+  const yes = eventsText => `Hi Stephen! This is ${who}. Congratulations! 🎓 I'm delighted to confirm I'll be at ${eventsText} on Saturday, 12 December.`;
   const no = `Hi Stephen! This is ${who}. Congratulations on your graduation! 🎓 Unfortunately I won't be able to make it on 12 December, but I'm celebrating with you in spirit.`;
   const wa = text => 'https://wa.me/' + (CONFIG.whatsapp || '') + '?text=' + encodeURIComponent(text);
-  document.getElementById('rsvp-yes').href = wa(yes);
+  const rsvp = (id, text) => { const el = document.getElementById(id); el.href = wa(text); el.hidden = false; };
+  rsvp('rsvp-yes', yes(invitedToParty ? 'both the graduation ceremony and the after-party' : 'the graduation ceremony'));
+  if (invitedToParty) {
+    document.getElementById('rsvp-yes-label').textContent = 'Accept both';
+    rsvp('rsvp-ceremony', yes('the graduation ceremony only') + " I won't be able to make the after-party.");
+    rsvp('rsvp-party', yes('the after-party only') + " I won't be able to make the ceremony.");
+  }
   document.getElementById('rsvp-no').href = wa(no);
 })();
 </script>

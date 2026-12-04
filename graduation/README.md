@@ -33,6 +33,7 @@ At the top of the `<script>` in `index.html`:
 const CONFIG = {
   whatsapp: "233592548849",               // RSVP buttons message this number
   rsvpBy: "Tuesday, 8 December",          // shown as "Kindly respond by …"
+  rsvpByDate: "2026-12-08",             // after this day the RSVP wording softens
   dressCode: "Smart casual · white & gold", // after-party only
   ceremonyEnds: "12:00",
   partyEnds: "18:00"
@@ -51,8 +52,8 @@ The Apple/Outlook calendar entries are the static files `ceremony.ics` and `afte
 - Ceremony at the GCTU Forecourt, plus the after-party (2:00 PM, Rubies Cuisine, Achiaman) only for guests whose link has `&party=1`
 - Add to calendar: Google Calendar, or hosted `.ics` files that open straight into Apple Calendar/Outlook, with a 1-day reminder
 - Google Maps directions to both venues
-- One-tap RSVP (accept or decline) via a pre-written WhatsApp message to Stephen
-- WhatsApp link preview image (`og-image.png`)
+- One-tap RSVP (accept or decline; after-party guests can also accept one event only), which becomes a thank-you once the guest's last event ends, via a pre-written WhatsApp message to Stephen
+- WhatsApp link preview image (`og-invite.png`)
 
 ## Files
 
@@ -62,5 +63,5 @@ The Apple/Outlook calendar entries are the static files `ceremony.ics` and `afte
 | `links.html` | Link builder (not indexed) |
 | `portrait.jpg` | Card portrait (480×600) |
 | `ceremony.ics`, `after-party.ics` | Calendar entries |
-| `og-image.png` | Link preview image (1200×630) |
+| `og-invite.png` | Link preview image (1200×630) |
 | `favicon.svg` | Browser tab icon |
