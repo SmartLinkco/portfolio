@@ -1,7 +1,7 @@
 # graduation
 
 Personal, interactive graduation invitations for **Stephen Gyan Bimpong**:
-BSc Computer Science, Ghana Communication Technology University (GCTU), Saturday 12 December 2026.
+BSc Computer Science, Ghana Communication Technology University (GCTU), Saturday 19 December 2026.
 
 Hosted temporarily inside the portfolio site: **https://www.stephengyanbimpong.com/graduation/**
 (the folder `graduation/` deploys with the rest of the portfolio on Vercel). The page is marked
@@ -32,8 +32,8 @@ At the top of the `<script>` in `index.html`:
 ```js
 const CONFIG = {
   whatsapp: "233592548849",               // RSVP buttons message this number
-  rsvpBy: "Tuesday, 8 December",          // shown as "Kindly respond by …"
-  rsvpByDate: "2026-12-08",             // after this day the RSVP wording softens
+  rsvpBy: "Tuesday, 15 December",          // shown as "Kindly respond by …"
+  rsvpByDate: "2026-12-15",             // after this day the RSVP wording softens
   dressCode: "Smart casual · white & gold", // after-party only
   ceremonyEnds: "12:00",
   partyEnds: "18:00"
@@ -48,12 +48,12 @@ The Apple/Outlook calendar entries are the static files `ceremony.ics` and `afte
 
 - Envelope-opening intro with the guest's name (keyboard and screen-reader friendly; shows the invitation directly if JavaScript is off)
 - Portrait (`portrait.jpg`) in an arched gold frame on the invitation card
-- Live countdown to 9:00 AM, 12 December 2026 (Accra time, GMT)
+- Live countdown to 9:00 AM, 19 December 2026 (Accra time, GMT)
 - Ceremony at the GCTU Forecourt, plus the after-party (2:00 PM, Rubies Cuisine, Achiaman) only for guests whose link has `&party=1`
 - Add to calendar: Google Calendar, or hosted `.ics` files that open straight into Apple Calendar/Outlook, with a 1-day reminder
 - Google Maps directions to both venues
 - One-tap RSVP (accept or decline; after-party guests can also accept one event only), which becomes a thank-you once the guest's last event ends, via a pre-written WhatsApp message to Stephen
-- WhatsApp link preview image (`og-invite.png`)
+- WhatsApp link preview image (`og-invite-19.png`)
 
 ## Files
 
@@ -63,5 +63,5 @@ The Apple/Outlook calendar entries are the static files `ceremony.ics` and `afte
 | `links.html` | Link builder (not indexed) |
 | `portrait.jpg` | Card portrait (480×600) |
 | `ceremony.ics`, `after-party.ics` | Calendar entries |
-| `og-invite.png` | Link preview image (1200×630) |
+| `og-invite-19.png` | Link preview image (1200×630) |
 | `favicon.svg` | Browser tab icon |
