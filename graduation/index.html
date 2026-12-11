@@ -369,7 +369,7 @@
     <dl class="facts">
       <div><dt>DATE</dt><dd>Saturday,<br>19 December 2026</dd></div>
       <div><dt>TIME</dt><dd>9:00 AM</dd></div>
-      <div><dt>VENUE</dt><dd>The Forecourt, GCTU</dd></div>
+      <div><dt>VENUE</dt><dd>Sports Complex, Main Campus, Tesano</dd></div>
       <div><dt>ARRIVAL</dt><dd>Please be seated by 8:45 AM</dd></div>
     </dl>
     <div class="actions">
@@ -535,7 +535,7 @@ const CONFIG = {
 
   // ---------- Maps ----------
   const maps = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
-  document.getElementById('map-ceremony').href = maps('Ghana Communication Technology University, Tesano, Accra');
+  document.getElementById('map-ceremony').href = maps('Sports Complex, Ghana Communication Technology University, Tesano, Accra');
   document.getElementById('map-party').href = maps('Rubies Cuisine, Achiaman');
 
   // ---------- Calendar ----------
@@ -543,7 +543,7 @@ const CONFIG = {
     ceremony: {
       title: "Stephen Gyan Bimpong's Graduation Ceremony",
       start: '20261219T090000Z', end: '20261219T' + CONFIG.ceremonyEnds.replace(':', '') + '00Z',
-      location: 'The Forecourt, Ghana Communication Technology University (GCTU), Accra',
+      location: 'Sports Complex, Main Campus, Ghana Communication Technology University (GCTU), Tesano, Accra',
       details: 'BSc Computer Science (First Class Honours) graduation of Stephen Gyan Bimpong. Please be seated by 8:45 AM.'
     },
     party: {

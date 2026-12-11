@@ -49,7 +49,7 @@ The Apple/Outlook calendar entries are the static files `ceremony.ics` and `afte
 - Envelope-opening intro with the guest's name (keyboard and screen-reader friendly; shows the invitation directly if JavaScript is off)
 - Portrait (`portrait.jpg`) in an arched gold frame on the invitation card
 - Live countdown to 9:00 AM, 19 December 2026 (Accra time, GMT)
-- Ceremony at the GCTU Forecourt, plus the after-party (2:00 PM, Rubies Cuisine, Achiaman) only for guests whose link has `&party=1`
+- Ceremony at the Sports Complex, GCTU Main Campus, Tesano, plus the after-party (2:00 PM, Rubies Cuisine, Achiaman) only for guests whose link has `&party=1`
 - Add to calendar: Google Calendar, or hosted `.ics` files that open straight into Apple Calendar/Outlook, with a 1-day reminder
 - Google Maps directions to both venues
 - One-tap RSVP (accept or decline; after-party guests can also accept one event only), which becomes a thank-you once the guest's last event ends, via a pre-written WhatsApp message to Stephen
